@@ -21,6 +21,14 @@ body {
   animation: ticker 28s linear infinite;
 }
 
+.catalog-menu-trigger:hover [class*="dropdown"],
+.catalog-menu-trigger:focus-within [class*="dropdown"] {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
 @keyframes ticker {
   0% {
     transform: translateX(0);

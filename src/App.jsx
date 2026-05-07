@@ -1,7 +1,7 @@
 import { Navigate, Route, Routes } from "react-router-dom";
 import AdminPage from "./pages/AdminPage";
 import HomePage from "./pages/HomePage";
-import ProductsPage from "./pages/ProductsPage";
+import ProductCatalogPage from "./pages/ProductCatalogPage";
 import ServicesPage from "./pages/ServicesPage";
 import { getProducts, saveProducts } from "./utils/productStorage";
 import { useEffect, useState } from "react";
@@ -21,7 +21,8 @@ function App() {
   return (
     <Routes>
       <Route path="/" element={<HomePage products={products} />} />
-      <Route path="/products" element={<ProductsPage products={products} />} />
+      <Route path="/products" element={<ProductCatalogPage />} />
+      <Route path="/products/:categorySlug" element={<ProductCatalogPage />} />
       <Route path="/services" element={<ServicesPage />} />
       <Route
         path="/admin"
