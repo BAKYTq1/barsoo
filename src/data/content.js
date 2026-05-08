@@ -9,8 +9,8 @@ export const navItems = [
   { label: "Услуги", to: "/services" },
   { label: "Ремонт", to: "/#repair" },
   { label: "Заказчики", to: "/#clients" },
-  { label: "Проекты", to: "/#projects" },
-  { label: "Новости", to: "/#news" },
+  { label: "Проекты", to: "/projects" },
+  { label: "Новости", to: "/news" },
   { label: "Контакты", to: "/#contacts" }
 ];
 

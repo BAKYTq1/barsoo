@@ -10,8 +10,8 @@ const navLabels = {
   "/services": "УСЛУГИ",
   "/#repair": "РЕМОНТ ОПАЛУБКИ",
   "/#clients": "ЗАКАЗЧИКИ",
-  "/#projects": "ПРОЕКТЫ",
-  "/#news": "НОВОСТИ",
+  "/projects": "ПРОЕКТЫ",
+  "/news": "НОВОСТИ",
   "/#contacts": "КОНТАКТЫ"
 };
 

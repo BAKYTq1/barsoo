@@ -1,0 +1,122 @@
+.page {
+  background: #ffffff;
+  min-height: calc(100vh - 180px);
+  padding: 28px 0 70px;
+}
+
+.article {
+  width: min(100% - 44px, 1120px);
+  margin: 0 auto;
+  color: #002f96;
+}
+
+.backTop {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: #002f96;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.backTop:hover {
+  text-decoration: underline;
+}
+
+.article h1 {
+  margin: 0 0 14px;
+  color: #002f96;
+  max-width: 760px;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1.18;
+}
+
+.mainImage {
+  display: block;
+  width: 100%;
+  max-height: 560px;
+  aspect-ratio: 2.15 / 1;
+  object-fit: cover;
+}
+
+.lead {
+  color: #002f96;
+  font-weight: 600;
+}
+
+.article p {
+  max-width: 860px;
+  margin: 14px 0 0;
+  color: #5f6f91;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.backBox {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 34px;
+  border: 2px solid #002f96;
+  max-width: 760px;
+  padding: 21px 24px;
+  color: #002f96;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.backBox span:first-child {
+  font-size: 18px;
+  line-height: 1;
+}
+
+.more {
+  margin-top: 36px;
+}
+
+.more h2 {
+  margin: 0 0 16px;
+  color: #002f96;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.moreGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.moreCard {
+  color: #002f96;
+  font-size: 12px;
+  line-height: 1.2;
+  text-decoration: none;
+}
+
+.moreCard img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.25 / 1;
+  margin-bottom: 8px;
+  object-fit: cover;
+}
+
+.moreCard:hover span {
+  text-decoration: underline;
+}
+
+@media (max-width: 560px) {
+  .article {
+    width: min(100% - 28px, 420px);
+  }
+
+  .article h1 {
+    font-size: 19px;
+  }
+
+  .moreGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+}

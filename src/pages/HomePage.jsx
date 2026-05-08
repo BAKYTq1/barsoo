@@ -9,7 +9,8 @@ import Footer from "../components/Footer";
 import Header from "../components/Header";
 import ProjectsCarousel from "../components/ProjectsCarousel";
 import SectionTitle from "../components/SectionTitle";
-import { clients, counters, news, projects, quickActions, topBar } from "../data/content";
+import { clients, counters, projects, quickActions, topBar } from "../data/content";
+import { newsData } from "../data/newsData";
 
 function HomePage({ products }) {
   const heroSlides = [
@@ -141,11 +142,11 @@ function HomePage({ products }) {
         <div className="container-main">
           <SectionTitle title="Новости" subtitle="Последние обновления компании." />
           <div className="grid gap-6 md:grid-cols-3">
-            {news.map((item) => (
-              <article key={item.title} className="rounded-xl bg-white p-6 shadow-sm">
+            {newsData.slice(0, 3).map((item) => (
+              <Link key={item.slug} to={`/news/${item.slug}`} className="block rounded-xl bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md">
                 <p className="text-sm font-semibold text-brand-700">{item.date}</p>
                 <h3 className="mt-2 text-lg font-semibold text-brand-900">{item.title}</h3>
-              </article>
+              </Link>
             ))}
           </div>
         </div>

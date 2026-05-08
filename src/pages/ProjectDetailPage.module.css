@@ -1,0 +1,165 @@
+.page {
+  background: #ffffff;
+  min-height: calc(100vh - 180px);
+}
+
+.hero {
+  position: relative;
+  min-height: 520px;
+  background-position: center;
+  background-size: cover;
+  color: #ffffff;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.66);
+}
+
+.heroInner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  min-height: 520px;
+  width: min(100% - 80px, 1240px);
+  max-width: none;
+  margin: 0 auto;
+  padding: 0;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.heroInner h1 {
+  max-width: 820px;
+  margin: 0;
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 1.08;
+}
+
+.heroInner p {
+  margin: 8px 0 0;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.content {
+  width: min(100% - 80px, 1240px);
+  max-width: none;
+  margin: 0 auto;
+  padding: 28px 0 76px;
+}
+
+.wideGallery {
+  display: grid;
+  grid-template-columns: repeat(var(--gallery-count, 3), minmax(0, 1fr));
+  gap: 0;
+  margin-bottom: 22px;
+}
+
+.wideGallery img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.detailGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 420px;
+  gap: 64px;
+  align-items: start;
+}
+
+.textBlock h2 {
+  margin: 8px 0 16px;
+  color: #002f96;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.textBlock p {
+  margin: 0 0 14px;
+  color: #5f6f91;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.backLink {
+  color: #002f96;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.backLink:hover {
+  text-decoration: underline;
+}
+
+.mediaBlock {
+  padding-top: 2px;
+}
+
+.mainImage {
+  display: block;
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+.thumbs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 5px;
+  margin-top: 8px;
+}
+
+.thumbs img {
+  display: block;
+  width: 100%;
+  height: 64px;
+  object-fit: cover;
+}
+
+@media (max-width: 760px) {
+  .hero,
+  .heroInner {
+    min-height: 310px;
+  }
+
+  .heroInner {
+    width: min(100% - 36px, 680px);
+  }
+
+  .heroInner h1 {
+    font-size: 28px;
+  }
+
+  .content {
+    width: min(100% - 36px, 680px);
+    padding: 18px 0 48px;
+  }
+
+  .detailGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .textBlock p {
+    font-size: 13px;
+  }
+
+  .mediaBlock {
+    max-width: 420px;
+  }
+}
+
+@media (max-width: 520px) {
+  .wideGallery {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .wideGallery img {
+    height: 110px;
+  }
+}
